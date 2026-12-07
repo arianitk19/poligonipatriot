@@ -96,7 +96,7 @@ async function writeHostingFiles() {
   try { products = JSON.parse(await readFile(join(ROOT, 'public/data/products.json'), 'utf8')); } catch { /* pa të dhëna lokale */ }
   const fixed = [
     ['/home-4-store/', '/'], ['/shop/', '/dyqani/'], ['/dyqani-online/', '/dyqani/'], ['/cart/', '/dyqani/'], ['/checkout/', '/dyqani/'],
-    ['/my-account/', '/'], ['/wp-login.php', '/'], ['/wp-admin/', '/admin/'], ['/blog/', '/'], ['/aplikimi/', '/apliko/'],
+    ['/my-account/', '/'], ['/wp-login.php', '/'], ['/wp-admin/', '/admin/'], ['/blog/', '/'], ['/aplikimi/', '/apliko/'], ['/black-friday/', '/dyqani/'],
   ];
   const cats = ['arme-te-shkurta', 'arme-te-gjata', 'shotgune', 'municione', 'optika', 'aksesore-veshje-taktike', 'te-tjera'];
   const prod = products.filter((p) => p.legacy_slug).map((p) => [`/product/${p.legacy_slug}/`, `/dyqani/produkt/?p=${p.slug}`]);
