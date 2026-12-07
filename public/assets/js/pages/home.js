@@ -1,4 +1,5 @@
 import '../hero-target.js';
+import '../hero-snow.js';
 import { getProducts } from '../data.js';
 import { productCard } from '../ui.js';
 

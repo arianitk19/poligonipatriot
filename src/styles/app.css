@@ -1575,3 +1575,9 @@ html.is-scrolling .range-svg *, html.is-scrolling .cert-svg *, html.is-scrolling
   .pd-title { overflow-wrap: anywhere; hyphens: auto; }
   .pd-title.is-long { font-size: clamp(1.9rem, 1.2rem + 2.4vw, 3.1rem); line-height: 0.98; }
 }
+
+/* ═════════════ Dimri: borë në ballinë (dhjetor – shkurt) ═════════════ */
+.hero-snow { position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity 1.6s ease; }
+.hero-frost { position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity 1.6s ease;
+  background: radial-gradient(70% 45% at 70% -8%, rgb(190 214 255 / 0.10), transparent 70%), linear-gradient(to bottom, rgb(200 220 255 / 0.04), transparent 40%); }
+.hero.is-winter .hero-snow, .hero.is-winter .hero-frost { opacity: 1; }
